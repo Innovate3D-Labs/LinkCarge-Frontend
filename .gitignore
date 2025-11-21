@@ -113,3 +113,5 @@ GoogleService-Info.plist
 *.tmp
 *.temp
 
+*.pub
+github # Or any private key files
